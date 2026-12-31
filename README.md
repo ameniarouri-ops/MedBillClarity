@@ -11,7 +11,7 @@ MedBillClarity is an educational, privacy-first prototype that helps US patients
 - Upload a provider bill PDF or paste its text.
 - Extract common fields and line-item charges from readable text.
 - Recalculate line-item totals and compare them with stated totals.
-- Highlight review prompts: possible duplicate line items, unclear descriptions, unusually large patient responsibility, and totals that do not reconcile.
+- Highlight review prompts: possible duplicate line items, unclear descriptions, and totals that do not reconcile.
 - Optionally compare patient responsibility on a provider bill with an EOB amount.
 - Generate a downloadable review summary (JSON) and a patient-friendly checklist of questions.
 - Process files in memory; the app does not intentionally save uploaded documents or extracted text.
@@ -71,6 +71,8 @@ pytest
 - `medbillclarity/analyzer.py`: deterministic checks and review prompts.
 - `medbillclarity/report.py`: downloadable report serialization.
 - `tests/`: automated unit tests using synthetic examples only.
+
+GitHub Actions runs the test suite on pushes to `main` and pull requests.
 
 ## Privacy and security
 
