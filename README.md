@@ -1,5 +1,7 @@
 # MedBillClarity
 
+[![Tests](https://github.com/ameniarouri-ops/MedBillClarity/actions/workflows/tests.yml/badge.svg)](https://github.com/ameniarouri-ops/MedBillClarity/actions/workflows/tests.yml)
+
 **Make sense of a medical bill before you pay it.**
 
 MedBillClarity is an educational, privacy-first prototype that helps US patients organize and review medical bills. It extracts readable text from PDFs or pasted text, summarizes charges, checks arithmetic, highlights items worth verifying, and compares a provider bill with an Explanation of Benefits (EOB).
@@ -30,6 +32,8 @@ streamlit run app.py
 ```
 
 Open the local URL printed by Streamlit.
+
+See [docs/DEMO_WALKTHROUGH.md](docs/DEMO_WALKTHROUGH.md) for a synthetic recruiter demo and [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for safe demo deployment guidance.
 
 ## Docker
 
