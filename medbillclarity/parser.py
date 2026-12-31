@@ -23,6 +23,8 @@ def _amount(value: str) -> float:
 def extract_pdf_text(data: bytes) -> str:
     if not data:
         raise ValueError("The uploaded PDF is empty.")
+    if len(data) > 10 * 1024 * 1024:
+        raise ValueError("PDF is too large. Maximum supported size is 10 MB.")
     reader = PdfReader(BytesIO(data), strict=False)
     if reader.is_encrypted:
         raise ValueError("Password-protected PDFs are not supported.")
